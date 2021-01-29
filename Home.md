@@ -17,3 +17,5 @@
 5. Una vez extraido abrimos el xampp y le damos a start en apache y my sql
 
 ![](https://github.com/YerayLlorca/MoodleBueno/blob/main/Captura5.PNG)
+
+6. Escribimos en google localhost/moodle
