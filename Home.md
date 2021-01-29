@@ -56,4 +56,4 @@
 
 15.
 
-![](https://github.com/YerayLlorca/MoodleBueno/blob/main/Captura15.PNG)
+![](https://github.com/YerayLlorca/MoodleBueno/blob/main/imagen_2021-01-29_172520.png)
