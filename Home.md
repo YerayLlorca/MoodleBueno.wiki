@@ -18,6 +18,6 @@
 
 ![](https://github.com/YerayLlorca/MoodleBueno/blob/main/Captura5.PNG)
 
-6. Escribimos en google localhost/moodle
+6. Escribimos en google localhost/moodle, nos saldrá esta pantalla, le damos a español y a continuar.
 
 ![](https://github.com/YerayLlorca/MoodleBueno/blob/main/imagen_2021-01-29_164851.png)
